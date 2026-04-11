@@ -1,5 +1,5 @@
-# 🧬 Computational Redox Engineering
-> ⚡ End-to-end pipeline for modelling haem protein systems, combining AI-based structure prediction with redox analysis.
+#  Computational Redox Engineering
+>  End-to-end pipeline for modelling haem protein systems, combining AI-based structure prediction with redox analysis.
 
 This repository implements an end-to-end computational pipeline combining deep learning-based protein–ligand structure prediction with downstream redox analysis for haem-containing protein systems. It includes GPU-accelerated Chai-1 inference workflows leveraging PyTorch and CUDA, with scalable execution on high-performance computing (HPC) clusters via SLURM.
 
@@ -7,19 +7,19 @@ The overall aim is to support computational redox engineering by generating stru
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
-- 🤖 AI-driven protein–ligand structure prediction (Chai-1)
-- 🧬 Support for single-heme and multi-heme systems
-- ⚡ GPU-accelerated inference using PyTorch (CUDA) for high-throughput structure prediction
-- 🔄 Batch processing of protein–ligand combinations
-- 🖥️ Scalable HPC execution on GPU clusters via SLURM job scheduling
-- 📊 Integration with downstream redox analysis pipelines
-- 📁 Structured workflow for reproducibility and scalability
+-  AI-driven protein–ligand structure prediction (Chai-1)
+-  Support for single-heme and multi-heme systems
+-  GPU-accelerated inference using PyTorch (CUDA) for high-throughput structure prediction
+-  Batch processing of protein–ligand combinations
+-  Scalable HPC execution on GPU clusters via SLURM job scheduling
+-  Integration with downstream redox analysis pipelines
+-  Structured workflow for reproducibility and scalability
 
 ---
 
-## 🧠 Workflow Overview
+##  Workflow Overview
 
 1. Prepare FASTA inputs for haem-containing protein systems  
 2. Run Chai-1 inference to generate structural candidates  
@@ -29,7 +29,7 @@ The overall aim is to support computational redox engineering by generating stru
 
 ---
 
-## 🧬 My Contribution
+##  My Contribution
 
 - Developed automated Chai-1 workflows for haem-containing protein systems  
 - Built pipelines for both single-heme and multi-heme configurations  
@@ -40,7 +40,7 @@ The overall aim is to support computational redox engineering by generating stru
 
 ---
 
-## 🧱 System Architecture
+## System Architecture
 
 This project is structured as a modular pipeline with two main components:
 
@@ -51,7 +51,7 @@ This separation enables scalable integration of AI-driven structure prediction w
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Computational-redox-engineering/
@@ -82,7 +82,7 @@ Computational-redox-engineering/
 
 ---
 
-## ⚙️ Core Scripts
+## Core Scripts
 
 ### `run_chai_one_heme.py`
 Runs Chai-1 inference on protein–ligand pairs using FASTA inputs, generating predicted structures and ranking scores.
@@ -92,7 +92,7 @@ Extends the workflow to multi-heme systems by processing protein + two ligand co
 
 ---
 
-## ⚙️ Usage
+## Usage
 
 ### Run single-heme inference
 
@@ -117,7 +117,7 @@ sbatch hpc/run_chai_two_hemes.slurm
 
 ---
 
-## 📊 Outputs
+## Outputs
 
 The pipeline generates:
 
@@ -129,13 +129,13 @@ The pipeline generates:
 
 ---
 
-## 🔍 Example Insight
+## Example Insight
 
 Preliminary modelling across haem protein systems demonstrates variation in predicted structural configurations depending on ligand composition, highlighting potential structural determinants influencing redox behaviour and electron transfer efficiency.
 
 ---
 
-## 🧠 Applications
+## Applications
 
 - Redox engineering of haem proteins  
 - Electron transfer pathway modelling  
@@ -145,7 +145,7 @@ Preliminary modelling across haem protein systems demonstrates variation in pred
 
 ---
 
-## ⚠️ License & Attribution
+## License & Attribution
 
 This repository includes original workflow development, analysis code, and project organisation by Hasini De Silva.
 
@@ -158,12 +158,12 @@ Please refer to included license files for full details.
 
 ---
 
-## 👤 Author
+## Author
 **Hasini De Silva**  
 
 ---
 
-## 📌 Notes
+## Notes
 
 This repository is actively being refined to improve:
 
