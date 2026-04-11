@@ -108,7 +108,7 @@ python src/run_chai_two_hemes.py
 
 ---
 
-## 🖥️ HPC Execution
+## HPC Execution
 
 ```bash
 sbatch hpc/run_chai_one_heme.slurm
